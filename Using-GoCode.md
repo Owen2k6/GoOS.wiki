@@ -60,3 +60,33 @@ Input
 `{getInput}`
 
 For example, in the print command, you can add any of these and it will replace {store} with the correct data when in run mode.
+
+# Sleep
+GoCode has a sleep command that will halt the code for a set amount of time (in milliseconds)
+
+For example, `sleep=1000` would put the thread to sleep for 1 second.
+
+# Stop
+Want to make the user have to press a key to continue? this line will help
+
+`stop=Press any key to continue`
+
+this will send a message to the user halting the thread and in dark red
+`Press any key to continue`
+
+You can set the string to anything or even leave it blank!
+
+# RandomNum
+make the OS generate a random number.
+
+example
+
+`randomnum=0=10=1` - This will generate a number between 0 and 10 then store it in variable 1 
+
+GoCode RandomNum requires a variable to store it to, otherwise it won't work.
+
+# Clear
+Self explanitory but it clears the console of all text before continuing
+This line does not require a = or will it ever need one.
+
+`clear` is all you need to put on one line.
