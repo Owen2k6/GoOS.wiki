@@ -90,3 +90,9 @@ Self explanitory but it clears the console of all text before continuing
 This line does not require a = or will it ever need one.
 
 `clear` is all you need to put on one line.
+
+# If
+You are able to compare variables together to either pass or kill or do nothing.
+
+example:
+`if=1=2=end` - If {1} and {2} match, the code will continue. if they don't match, then it will end the code.
