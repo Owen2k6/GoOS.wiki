@@ -95,4 +95,4 @@ This line does not require a = or will it ever need one.
 You are able to compare variables together to either pass or kill or do nothing.
 
 example:
-`if=1=2=end` - If {1} and {2} match, the code will continue. if they don't match, then it will end the code.
+`if=1=equals=2=end` - If {1} and {2} match, the code will continue. if they don't match, then it will end the code.
