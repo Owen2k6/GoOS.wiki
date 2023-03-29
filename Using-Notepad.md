@@ -1,31 +1,25 @@
->NOTEPAD REQUIRES A GoOS HDD
+GoOS Notepad 2.0 is a command-line text editor similar to Nano.
 
-GoOS Notepad is a little bit more complicated then something like notepad on windows.
+## Launching GoOS Notepad
+You can open GoOS Notepad by navigating to your desired directory, then typing `notepad <filename>`, where `<filename>` is the name of the file that you wish to edit.
 
-To start Notepad, just simply run
+## Keyboard Shortcuts
+- Arrow Keys: Use the arrow keys to move the text cursor around the document. The up and down arrow keys move the cursor up and down, while the left and right arrow keys move it left and right.
 
-`0:\notepad`
+- Ctrl+Left/Right Arrow Keys: Use the Ctrl key in combination with the left and right arrow keys to move the cursor to the previous or next word.
 
-Then it will ask for a file to open/create
+- Ctrl+Up/Down Arrow Keys: Use the Ctrl key in combination with the up and down arrow keys to move the cursor to the start or end of the document.
 
-In this example, we're going to use test.txt
+- ^X - Quit: To quit the editor, press the Ctrl key and the X key at the same time. This will exit the editor and return you to the command prompt.
 
-`test.txt`
+- ^S - Save: To save your changes to the file you're editing, press the Ctrl key and the S key at the same time. This will save the changes and write them to the file.
 
-The notepad app will now ask a yes/no question about opening/reading the contents.
+- ^I - Info: To see the current line and column number of the cursor, press the Ctrl key and the I key at the same time.
 
-type `yes` and double press enter
+- ^K - Cut Line: To delete the current line and save it to the clipboard, press the Ctrl key and the K key at the same time.
 
-The command prefix in Notepad is `:`
+- ^V - Paste: To paste the contents of the clipboard at the current cursor position, press the Ctrl key and the V key at the same time.
+## Source Code
+GoOS Notepad is open source. You may view its source code here:
 
-press it when outside -INSERT- mode to activate commands.
-
-To recieve a list of the commands, type `:help`
-
-if you just want to get into writing notes, press `I` to enter -INSERT- mode. (if you currently have command mode on press ESC)
-
-To exit -INSERT- mode press ESC
-
-To exit Notepad, enter the command `:wq` or `:quit`
-
-wq saves whereas quit will not save.
+https://github.com/Owen2k6/GoOS/blob/main/GoOS/TextEditor.cs
