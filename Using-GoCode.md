@@ -26,3 +26,5 @@ To print "Hello World!" to the console.
 
 Then you can test it by running it with `run filename-here` in the directory its in.
 
+# Variables
+
