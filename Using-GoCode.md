@@ -28,4 +28,10 @@ Then you can test it by running it with `run filename-here` in the directory its
 
 # Variables
 
-### test
+### Strings
+
+`string name-here = "value"`
+
+### Integers
+
+`int name-here = number here`
