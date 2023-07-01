@@ -1,5 +1,8 @@
 >GoCode Requires GoOS HDD support to be enabled.
 
+Note: As of now, if statements are limited. 
+sThe only way to get the full functionality that you get from other languages is to combine it with `goto`.
+
 # What is GoCode
 
 GoCode is a simple coding language used for GoOS in order for users to make apps and maybe even games!
