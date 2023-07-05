@@ -1,6 +1,6 @@
 >GoCode Requires GoOS HDD support to be enabled.
 
-Spearheadedwith much pain by ekeleze.
+Spearheaded with much pain by ekeleze.
 
 Note: As of now, if statements are limited.<br>
 The only way to get the full functionality that you get from other languages is to combine it with `goto`.
