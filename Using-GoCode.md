@@ -16,7 +16,7 @@ Feel free to contribute
 To start, make a file that ends in .goexe or .gexe. Then open it in notepad.
 
 Next, you are going to want to register your programs name with GoOS so you can save variables for later, like so:
-`regprog=program name here` (but replace "program name here" with your program name. Make sure it's unique.)
+`regprog=program name here`<br>(but replace "program name here" with your program name. Make sure it's unique.)
 
 Note: You don't technically have to do this, but it's recommended if you want to save variables.
 
@@ -25,7 +25,7 @@ Now, to print hello world:
 or if you want to use println:
 `println="Hello World!`
 
-Then you can test it by running it with `run filename-here` in the directory its in.
+Then you can test it by running it with `run filename-here` in the directory its in after saving and quitting the notepad.
 
 # Variables
 
