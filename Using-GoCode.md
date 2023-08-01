@@ -23,9 +23,9 @@ Next, you are going to want to register your programs name with GoOS so you can 
 Note: You don't technically have to do this, but it's recommended if you want to save variables.
 
 Now, to print hello world:
-`print="Hello World!`<br>
+`print="Hello World!"`<br>
 or if you want to use println:
-`println="Hello World!`
+`println="Hello World!"`
 
 Then you can test it by running it with `run filename-here` in the directory its in after saving and quitting the notepad.
 
