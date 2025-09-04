@@ -1,4 +1,4 @@
-# Giff
+# Giff Programming Language
 
 - [Home](Giff-Home)
 - [Language Specification](Giff-Language-Specification)
@@ -13,7 +13,7 @@
 - [Examples](Giff-Examples)
 - [Troubleshooting](Giff-Troubleshooting)
 
-## GoCode
+## GoCode Programming Language
 - [Home](GoCode-Home)
 - [Language](GoCode-Language)
 - [Windows & UI](GoCode-Windows-and-UI)
@@ -24,7 +24,7 @@
 - [Examples](GoCode-Examples)
 - [Troubleshooting](GoCode-Troubleshooting)
 
-## 9xCode (9xc)
+## 9xCode Programming Language
 - [Home](9xc-Home)
 - [Language & Basics](9xc-Language)
 - [Console](9xc-Console)
