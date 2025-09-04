@@ -14,7 +14,7 @@ At present, the wiki focuses on the **GoOS scripting and coding languages**.
 
 ## Languages
 
-### [Giff](Home)
+### [Giff](Giff-Home)
 The graphical interface scripting framework of GoOS, designed to build UI layouts declaratively.  
 Pages:
 - [Language Specification](Giff-Language-Specification)
