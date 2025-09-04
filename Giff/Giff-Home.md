@@ -1,10 +1,9 @@
 # GoOS Giff — Home
 
-Welcome to the **Giff** scripting language for GoOS (v0.35). Giff is a tiny, Cosmos-safe UI scripting language that builds GoOS windows and controls, wires events, and performs simple logic, file I/O, and HTTP (plain `http://`) fetches.
+Welcome to the **Giff** scripting language for GoOS (v0.35). Giff is a tiny, UI scripting language that builds GoOS windows and controls, wires events, and performs simple logic, file I/O, and HTTP (plain `http://`) fetches.
 
-- No threads, no reflection, no P/Invoke.
 - Designed for British English spellings (e.g., *colour*), but property keys are case-insensitive.
-- Version: **0.35** — Authors: Owen2k6, GoOS Team.
+- Version: **0.35**
 
 ## What you can do
 
