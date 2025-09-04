@@ -12,3 +12,14 @@
 - [Persistence & State](Giff-Persistence-and-State)
 - [Examples](Giff-Examples)
 - [Troubleshooting](Giff-Troubleshooting)
+
+## GoCode
+- [Home](GoCode-Home)
+- [Language](GoCode-Language)
+- [Windows & UI](GoCode-Windows-and-UI)
+- [Variables & Types](GoCode-Variables-and-Types)
+- [Control Flow](GoCode-Control-Flow)
+- [Persistence](GoCode-IO-and-Persistence)
+- [Console & Colours](GoCode-Console-and-Colours)
+- [Examples](GoCode-Examples)
+- [Troubleshooting](GoCode-Troubleshooting)
